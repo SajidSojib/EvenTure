@@ -10,7 +10,13 @@ export const routes = createBrowserRouter([
       {
         index: true,
         Component: Home,
-      },
+        hydrateFallbackElement: (
+          <div className="flex items-center justify-center h-screen">
+            <span className="loading loading-dots loading-xl"></span>
+          </div>
+        ),
+        loader: () => fetch("/events.json"),
+      }
     ],
   },
   {

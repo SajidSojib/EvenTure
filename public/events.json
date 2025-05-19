@@ -1,7 +1,7 @@
 [
   {
     "id": "event_001",
-    "name": "Tech Innovators Conference 2025",
+    "name": "Tech Innovation Conference",
     "thumbnail": "https://i.ibb.co/yFQR8MQH/tech-innovation.jpg",
     "category": "Technology",
     "date": "2025-05-15",
@@ -15,7 +15,7 @@
     "thumbnail": "https://i.ibb.co/xrnCp2J/modern-art.jpg",
     "category": "Art",
     "date": "2025-06-10",
-    "location": "Bangladesh Shilpakala Academy, Dhaka",
+    "location": "Bangladesh Shilpakala Academy",
     "entry_fee": 300,
     "description": "Step into the vibrant world of contemporary creativity at the Modern Art Expo. This event showcases paintings, installations, sculptures, and digital artwork by both local and international artists. Participate in live art sessions, attend artist talks, and get inspired by the evolving art landscape."
   },

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link, NavLink } from "react-router";
 import { Spin as Hamburger } from "hamburger-react";
 import { IoLogInSharp } from "react-icons/io5";
+import { FaUserCircle } from "react-icons/fa";
 
 const Navbar = () => {
   const [isOpen, setOpen] = useState(false);
@@ -47,7 +48,8 @@ const Navbar = () => {
 
         {/* nav button */}
         <div>
-          <div className="hidden lg:block">
+          <div className="hidden lg:flex lg:items-center gap-2">
+            <FaUserCircle size={38} color='#5aa48d'/>
             <button className="relative inline-flex items-center px-8 py-1 overflow-hidden text-lg font-medium text-[#5aa48d] border-3 border-[#5aa48d] rounded-full hover:text-white group hover:bg-gray-50 group">
               <span className="absolute left-0 block w-full h-0 transition-all bg-[#5aa48d] opacity-100 group-hover:h-full top-1/2 group-hover:top-0 duration-400 ease"></span>
               <span className="absolute right-0 flex items-center justify-start w-10 h-10 duration-300 transform translate-x-full group-hover:translate-x-2 ease">
@@ -56,7 +58,8 @@ const Navbar = () => {
               <span className="relative">Login</span>
             </button>
           </div>
-          <div className="lg:hidden flex items-center justify-center">
+          <div className="lg:hidden flex gap-2 items-center justify-center">
+            <FaUserCircle size={38} color='#5aa48d'/>
             <Hamburger toggled={isOpen} toggle={setOpen} color="#5aa48d" />
           </div>
           <ul
