@@ -1,11 +1,14 @@
 import { createBrowserRouter, Link } from "react-router";
 import Root from "../Layouts/Root";
 import Home from "../Pages/Home";
+import Error2 from "../Pages/Error2";
+import Error from "../Pages/Error";
 
 export const routes = createBrowserRouter([
   {
     path: "/",
     Component: Root,
+    errorElement:Error2,
     children: [
       {
         index: true,
@@ -21,6 +24,6 @@ export const routes = createBrowserRouter([
   },
   {
     path: "*",
-    element: <Link to="/">404 Not Found</Link>,
+    element: <Error></Error>,
   }
 ]);

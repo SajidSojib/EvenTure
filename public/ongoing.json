@@ -1,0 +1,38 @@
+[
+    {
+      "id": 1,
+      "eventName": "React Bangladesh Bootcamp",
+      "image": "https://i.ibb.co/6Rv9hy6S/react.jpg",
+      "category": "Technology",
+      "startDate": "2025-05-15",
+      "endDate": "2025-05-22",
+      "location": "Basis Auditorium, Dhaka",
+      "ticketPrice": 700,
+      "status": "ongoing",
+      "description": "A hands-on coding bootcamp for frontend developers focused on mastering React.js. Includes live coding, project building, and sessions with experienced mentors. Participants receive a certificate upon completion."
+    },
+  {
+    "id": 2,
+    "eventName": "Urban Photography Exhibition",
+    "image": "https://i.ibb.co/qLg5TTj6/urban.jpg",
+    "category": "Art",
+    "startDate": "2025-05-10",
+    "endDate": "2025-05-20",
+    "location": "Drik Gallery, Dhaka",
+    "ticketPrice": 150,
+    "status": "ongoing",
+    "description": "A week-long exhibition featuring urban photography from Bangladesh’s top photographers. Explore unique perspectives of city life, culture, and architecture through the lens. Live artist talks and walkthroughs available every evening."
+  },
+  {
+    "id": 3,
+    "eventName": "International Food Fest",
+    "image": "https://i.ibb.co/m5dDrdDC/food-fest.jpg",
+    "category": "Lifestyle",
+    "startDate": "2025-05-14",
+    "endDate": "2025-05-19",
+    "location": "Gulshan Lake Park, Dhaka",
+    "ticketPrice": 100,
+    "status": "ongoing",
+    "description": "Celebrate global cuisines at Dhaka's biggest international food festival. Taste delicious street food, attend cooking shows, and enjoy live music. Daily raffles, discounts, and cultural performances await food lovers."
+  }
+]
