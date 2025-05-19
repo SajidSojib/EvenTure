@@ -1,0 +1,62 @@
+[
+  {
+    "id": "event_001",
+    "name": "Tech Innovators Conference 2025",
+    "thumbnail": "https://i.ibb.co/yFQR8MQH/tech-innovation.jpg",
+    "category": "Technology",
+    "date": "2025-05-15",
+    "location": "Dhaka Convention Center, Dhaka",
+    "entry_fee": 500,
+    "description": "An exclusive gathering of tech leaders and innovators from across the globe. The conference will feature keynote speeches from industry pioneers, interactive panels, startup pitches, and tech showcases. It's an excellent opportunity for networking, learning about the latest trends, and exploring innovations in AI, blockchain, IoT, and more."
+  },
+  {
+    "id": "event_002",
+    "name": "Modern Art Expo",
+    "thumbnail": "https://i.ibb.co/xrnCp2J/modern-art.jpg",
+    "category": "Art",
+    "date": "2025-06-10",
+    "location": "Bangladesh Shilpakala Academy, Dhaka",
+    "entry_fee": 300,
+    "description": "Step into the vibrant world of contemporary creativity at the Modern Art Expo. This event showcases paintings, installations, sculptures, and digital artwork by both local and international artists. Participate in live art sessions, attend artist talks, and get inspired by the evolving art landscape."
+  },
+  {
+    "id": "event_003",
+    "name": "Dhaka Startup Summit",
+    "thumbnail": "https://i.ibb.co/Q70pmwyd/startup-summit.jpg",
+    "category": "Business",
+    "date": "2025-07-01",
+    "location": "BICC, Dhaka",
+    "entry_fee": 1000,
+    "description": "A premier event for entrepreneurs, investors, and tech enthusiasts, the Dhaka Startup Summit brings together the brightest minds in the startup ecosystem. Enjoy pitch competitions, panel discussions, mentorship sessions, and exhibitions from Bangladesh’s rising startups. Ideal for those seeking to launch, grow, or fund a startup."
+  },
+  {
+    "id": "event_004",
+    "name": "National Science Fair",
+    "thumbnail": "https://i.ibb.co/q3312MkP/science-fair.jpg",
+    "category": "Science",
+    "date": "2025-06-20",
+    "location": "National Museum, Dhaka",
+    "entry_fee": 100,
+    "description": "A celebration of scientific talent and innovation. The National Science Fair features science projects and experiments from students across the country. Engage in hands-on activities, robotics showcases, and interactive science demos. Great for families, students, and anyone passionate about science and technology."
+  },
+  {
+    "id": "event_005",
+    "name": "City Marathon 2025",
+    "thumbnail": "https://i.ibb.co/pBXRs5Bm/marathon.jpg",
+    "category": "Sports",
+    "date": "2025-05-25",
+    "location": "Hatirjheel, Dhaka",
+    "entry_fee": 200,
+    "description": "Join thousands of runners at the City Marathon 2025 — a community-driven race promoting health, unity, and awareness. Whether you're a seasoned athlete or a first-time participant, there’s a category for everyone. The event includes a 5K fun run, 10K race, and half marathon, followed by music and refreshments at the finish line."
+  },
+  {
+    "id": "event_006",
+    "name": "UX/UI Design Bootcamp",
+    "thumbnail": "https://i.ibb.co/pjyMKDgK/bootcamp.jpg",
+    "category": "Design",
+    "date": "2025-06-05",
+    "location": "Creative IT Institute, Dhaka",
+    "entry_fee": 800,
+    "description": "An intensive, full-day bootcamp for aspiring designers. Learn the latest principles of user experience and user interface design through hands-on workshops, design sprints, and expert lectures. The bootcamp covers tools like Figma, Adobe XD, and usability testing, and concludes with a portfolio review session by senior designers."
+  }
+]
