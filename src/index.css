@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@import 'keen-slider/keen-slider.min.css';
+
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
