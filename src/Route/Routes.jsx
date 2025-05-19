@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter, Link } from "react-router";
 import Root from "../Layouts/Root";
 import Home from "../Pages/Home";
 
@@ -13,4 +13,8 @@ export const routes = createBrowserRouter([
       },
     ],
   },
+  {
+    path: "*",
+    element: <Link to="/">404 Not Found</Link>,
+  }
 ]);
