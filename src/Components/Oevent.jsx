@@ -3,6 +3,7 @@ import { toast } from "react-toastify";
 const Oevent = ({event}) => {
     return (
       <div
+        data-aos={event.id % 2 === 0 ? "fade-up-right" : "fade-up-left"}
         className={`p-14 bg-[#d2eae2] rounded-3xl flex items-center justify-between flex-col ${
           event.id % 2 === 0 ? "xl:flex-row-reverse" : "xl:flex-row"
         } gap-4 transform hover:scale-105 duration-300 hover:shadow-xl/30`}
@@ -48,7 +49,7 @@ const Oevent = ({event}) => {
           <button
             onClick={() =>
               toast.warning(
-                "Tickets can be only booked from the vanue right now"
+                "Tickets can only be booked from the vanue right now"
               )
             }
             className="btn bg-[#1a4939] text-white w-full rounded-2xl"

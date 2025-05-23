@@ -1,8 +1,9 @@
 import React from 'react';
 
 const Uevent = ({event}) => {
+
     return (
-      <div className="bg-white rounded-2xl flex flex-col gap-4 transform hover:scale-105 duration-300 hover:shadow-xl/30">
+      <div data-aos='fade-up' className="bg-white rounded-2xl flex flex-col gap-4 transform hover:scale-105 duration-300 hover:shadow-xl/30">
         <img
           className="w-full h-52 rounded-t-2xl"
           src={event.thumbnail}

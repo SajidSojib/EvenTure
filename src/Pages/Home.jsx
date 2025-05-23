@@ -3,6 +3,7 @@ import Hero from '../Components/Hero';
 import { useLoaderData } from 'react-router';
 import UpcomingEvents from '../Components/UpcomingEvents';
 import OngoingEvents from '../Components/OngoingEvents';
+import Offers from '../Components/Offers';
 const Home = () => {
     const events = useLoaderData();
     
@@ -18,6 +19,7 @@ const Home = () => {
           }
         >
           <OngoingEvents></OngoingEvents>
+          <Offers></Offers>
         </Suspense>
       </div>
     );

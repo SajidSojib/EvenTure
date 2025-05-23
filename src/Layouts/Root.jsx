@@ -1,9 +1,14 @@
-import React, { Suspense } from "react";
+import React, { Suspense, useEffect } from "react";
 import Navbar from "../Components/Navbar";
 import { Outlet } from "react-router";
 import Footer from "../Components/Footer";
 import { ToastContainer } from "react-toastify";
+import AOS from "aos";
+import "aos/dist/aos.css";
 const Root = () => {
+  useEffect(() => {
+    AOS.init({duration: 1000, anchorPlacement: "top-center"});
+  }, []);
   return (
     <div>
       <Navbar></Navbar>

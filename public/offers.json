@@ -1,0 +1,20 @@
+[
+  {
+    "id": "offer_001",
+    "title": "Curated Local Events",
+    "icon": "📍",
+    "description": "Easily find tech meetups, art exhibitions, sports events, and more—all happening near you. We bring the best of your local scene right to your screen."
+  },
+  {
+    "id": "offer_002",
+    "title": "Real-Time Event Updates",
+    "icon": "⏰",
+    "description": "Stay in the loop with instant notifications about event changes, ticket availability, and seat reservations—so you never miss a moment."
+  },
+  {
+    "id": "offer_003",
+    "title": "Secure Booking & Feedback",
+    "icon": "🔒",
+    "description": "Reserve seats safely with just a few clicks and share your event experience. Your feedback helps the community and organizers improve."
+  }
+]
