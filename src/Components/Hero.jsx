@@ -76,10 +76,10 @@ const Hero = ({events}) => {
     return (
       <div className="w-11/12 md:w-10/12 space-y-14 mt-8 mx-auto py-24">
         <div className="text-center space-y-5">
-          <h1 data-aos="fade-up" className="text-5xl font-bold text-[#307a62]">
+          <h1 data-aos="fade-up" className="cinzel text-5xl font-bold text-[#307a62]">
             Discover Local Events
           </h1>
-          <p data-aos="fade-up" className="mt-4 w-2/3 mx-auto text-lg text-[#6fa694]">
+          <p data-aos="fade-up" className="mt-4 w-2/3 mx-auto text-lg text-gray-500">
             Explore tech conferences, business meetups, art exhibitions, sports
             events, and more — all happening near you. Join the experience,
             connect with your community, and never miss out again.

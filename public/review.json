@@ -1,0 +1,56 @@
+[
+  {
+    "id": "review_001",
+    "name": "Sakib Hasan",
+    "image": "https://i.ibb.co/kV8QDZhP/lawyer9.png",
+    "attendedEvent": "React Bangladesh Bootcamp",
+    "stars": "⭐ ⭐ ⭐ ⭐ ⭐",
+    "brief": "A flawless experience with React Bootcamp via Eventure.",
+    "review": "As a front-end developer looking to level up, Eventure helped me find and join the React Bangladesh Bootcamp without any friction. The interface was clean, I could reserve my spot easily, and I even got a reminder email before the event. The entire experience was so seamless that I’ll definitely use Eventure again for future learning events."
+  },
+  {
+    "id": "review_002",
+    "name": "Tanjim Alam",
+    "image": "https://i.ibb.co/5Xr19dhr/lawyer3.jpg",
+    "attendedEvent": "Urban Photography Exhibition",
+    "stars": "⭐ ⭐ ⭐ ⭐",
+    "brief": "Found and booked an art event easily with Eventure.",
+    "review": "I love photography, and thanks to Eventure, I discovered the Urban Photography Exhibition. What stood out was how quickly I could explore details and secure my entry. I even received updates on the location and timing. This kind of platform makes event discovery so convenient, especially for niche interests like mine."
+  },
+  {
+    "id": "review_003",
+    "name": "Zahidul Karim",
+    "image": "https://i.ibb.co/BHyjWzwK/lawyer2.jpg",
+    "attendedEvent": "Green Dhaka Eco Fair",
+    "stars": "⭐ ⭐ ⭐ ⭐ ⭐",
+    "brief": "Last-minute booking made easy and fast!",
+    "review": "I’m always interested in sustainability events, and I stumbled upon the Green Dhaka Eco Fair through Eventure just a day before it started. The entire booking process was effortless, and I was even able to reserve my seat on mobile. It’s awesome that the platform keeps you informed and ready for last-minute opportunities."
+  },
+  {
+    "id": "review_004",
+    "name": "Fahim Ahmed",
+    "image": "https://i.ibb.co/pBn32wn5/lawyer6.jpg",
+    "attendedEvent": "International Food Fest",
+    "stars": "⭐ ⭐ ⭐ ⭐",
+    "brief": "Smooth booking and great reminders for the Food Fest.",
+    "review": "The International Food Fest was buzzing with energy and flavors, and Eventure made it easy to be part of it. The UI is intuitive, and the reminder feature was really helpful. It saved me from missing the opening ceremony. I enjoyed the event and would absolutely trust Eventure for my next outing."
+  },
+  {
+    "id": "review_005",
+    "name": "Rafid Chowdhury",
+    "image": "https://i.ibb.co/RkHD0Zt0/lawyer7.png",
+    "attendedEvent": "Tech Future Conference 2025",
+    "stars": "⭐ ⭐ ⭐ ⭐ ⭐",
+    "brief": "Professional and seamless experience for tech events.",
+    "review": "I’ve attended tech conferences before, but booking through Eventure made this one stand out. I could view the full agenda, register smoothly, and even share the event with colleagues easily. Everything felt very polished and professional — this is the kind of tool that enhances the entire event-going experience."
+  },
+  {
+    "id": "review_006",
+    "name": "Imran Kabir",
+    "image": "https://i.ibb.co/rGVc4L1t/lawyer8.png",
+    "attendedEvent": "Startup Pitch Night",
+    "stars": "⭐ ⭐ ⭐ ⭐ ⭐",
+    "brief": "Loved the Pitch Night – easy to discover and attend.",
+    "review": "Startup Pitch Night was thrilling! The energy, ideas, and networking were all amazing, and I wouldn’t have found it without Eventure. It’s great to have a platform that doesn’t just show you what's happening but also makes the whole journey — from discovering to attending — enjoyable. A top-tier experience!"
+  }
+]

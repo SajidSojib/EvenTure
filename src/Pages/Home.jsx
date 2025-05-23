@@ -4,6 +4,7 @@ import { useLoaderData } from 'react-router';
 import UpcomingEvents from '../Components/UpcomingEvents';
 import OngoingEvents from '../Components/OngoingEvents';
 import Offers from '../Components/Offers';
+import Reviews from '../Components/Reviews';
 const Home = () => {
     const events = useLoaderData();
     
@@ -19,7 +20,24 @@ const Home = () => {
           }
         >
           <OngoingEvents></OngoingEvents>
+        </Suspense>
+        <Suspense
+          fallback={
+            <div className="flex items-center justify-center h-screen">
+              <span className="loading loading-spinner loading-xl"></span>
+            </div>
+          }
+        >
           <Offers></Offers>
+        </Suspense>
+        <Suspense
+          fallback={
+            <div className="flex items-center justify-center h-screen">
+              <span className="loading loading-spinner loading-xl"></span>
+            </div>
+          }
+        >
+          <Reviews></Reviews>
         </Suspense>
       </div>
     );

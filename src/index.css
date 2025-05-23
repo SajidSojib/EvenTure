@@ -1,5 +1,12 @@
 @import "tailwindcss";
-@plugin "daisyui";
+@plugin "daisyui" {
+  themes: light --default;
+}
+@plugin "daisyui/theme" {
+  name: "light";
+  default:true;
+  --color-primary: #1a4939;
+}
 @import 'keen-slider/keen-slider.min.css';
 
 .poppins-regular {
@@ -7,7 +14,11 @@
   font-weight: 400;
   font-style: normal;
 }
-
+.cinzel {
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
 /* carousel style from doc */
 [class^="number-slide"],
 [class*=" number-slide"] {
