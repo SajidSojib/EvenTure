@@ -3,6 +3,8 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import { RouterProvider } from "react-router";
 import { routes } from "./Route/Routes.jsx";
+import AuthProvider from "./Provider/AuthProvider.jsx";
+import { ToastContainer } from "react-toastify";
 
 
 createRoot(document.getElementById("root")).render(
@@ -13,6 +15,9 @@ createRoot(document.getElementById("root")).render(
       </div>
     }
   >
+    <AuthProvider>
     <RouterProvider router={routes}></RouterProvider>
+    <ToastContainer></ToastContainer>
+    </AuthProvider>
   </StrictMode>
 );
