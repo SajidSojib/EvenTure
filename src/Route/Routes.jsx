@@ -5,6 +5,10 @@ import Error2 from "../Pages/Error2";
 import Error from "../Pages/Error";
 import Login from "../Pages/Login";
 import Register from "../Pages/Register";
+import Upgrade from "../Pages/Upgrade";
+import ForgetPass from "../Pages/ForgetPass";
+import PrivateRoutes from "../Layouts/PrivateRoutes";
+import Details from "../Pages/Details";
 
 export const routes = createBrowserRouter([
   {
@@ -27,9 +31,27 @@ export const routes = createBrowserRouter([
         Component: Login,
       },
       {
+        path: "/forget-password",
+        Component: ForgetPass,
+      },
+      {
         path: "/register",
         Component: Register,
       },
+      {
+        path: "/upgrade",
+        element: <PrivateRoutes><Upgrade></Upgrade></PrivateRoutes>,
+        hydrateFallbackElement: (
+          <div className="flex items-center justify-center h-screen">
+            <span className="loading loading-dots loading-xl"></span>
+          </div>
+        ),
+        loader: () => fetch("/premium.json"),
+      },
+      {
+        path: '/profile',
+        element: <PrivateRoutes><Details></Details></PrivateRoutes>
+      }
     ],
   },
 

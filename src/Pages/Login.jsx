@@ -9,6 +9,11 @@ const Login = () => {
   const { signInUser, googleSignIn } = use(AuthContext);
   const [showPassword, setShowPassword] = useState(false);
   const [remember, setRemember] = useState('');
+  const [refmail, setRefmail] = useState('');
+
+  const handleChange = (event) => {
+    setRefmail(event.target.value);
+  }
   const handleSubmit = (event) => {
     event.preventDefault();
     const email = event.target.email.value;
@@ -39,11 +44,7 @@ const Login = () => {
           confirmButtonText: "Ok",
         });
       })
-      .catch((err) => toast.error(toast.error(
-          `Missing password requirements!!!\n"` +
-            err.message.split("[")[1].split("]")[0] +
-            `"`
-        )));
+      .catch((err) => toast.error(err.message));
   };
   return (
     <div
@@ -59,6 +60,7 @@ const Login = () => {
           <fieldset className="fieldset">
             <label className="label">Email</label>
             <input
+              onChange={handleChange}
               name="email"
               type="email"
               className="input"
@@ -69,13 +71,13 @@ const Login = () => {
               <input
                 name="password"
                 type={showPassword ? "text" : "password"}
-                className="input"
+                className="input z-0"
                 placeholder="Password"
               />
               <button
                 type="button"
                 onClick={() => setShowPassword(!showPassword)}
-                className="cursor-pointer absolute right-4 top-1/2 -translate-y-1/2"
+                className="z-10 cursor-pointer absolute right-4 top-1/2 -translate-y-1/2"
               >
                 {showPassword ? <FaEyeSlash size={22} /> : <FaEye size={22} />}
               </button>
@@ -84,7 +86,7 @@ const Login = () => {
               {
                 remember && <p className="mt-2 text-yellow-500">Can't remember password? Click here</p>
               }
-              <a className="link link-hover font-semibold">Forgot password?</a>
+              <Link to="/forget-password" state={{email:refmail}} className="link link-hover font-semibold">Forgot password?</Link>
             </div>
 
             {/* login btn */}
@@ -100,6 +102,7 @@ const Login = () => {
             </button>
             {/* login with google */}
             <button
+              type="button"
               onClick={handleGoogleSubmit}
               className="btn hover:bg-primary hover:text-white bg-white text-black border-primary"
             >

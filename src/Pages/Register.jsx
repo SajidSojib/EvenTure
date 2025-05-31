@@ -5,6 +5,7 @@ import { AuthContext } from '../Provider/AuthProvider';
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 import Swal from 'sweetalert2';
 import { toast } from 'react-toastify';
+import { updateProfile } from 'firebase/auth';
 
 const Register = () => {
      const { createUser, googleSignIn } = use(AuthContext);
@@ -21,7 +22,10 @@ const Register = () => {
          createUser(email, password)
            .then((res) => {
              //  res.user.displayName = event.target.name.value;
-             res.user.photoURL = photo;
+            //  res.user.photoURL = photo;
+             updateProfile(res.user, {
+               photoURL: photo
+             })
              Swal.fire({
                title: "User Created Successfully",
                text: "You are loged in now",
@@ -88,13 +92,13 @@ const Register = () => {
                 <input
                   name="password"
                   type={showPassword ? "text" : "password"}
-                  className="input"
+                  className="input z-0"
                   placeholder="Password"
                 />
                 <button
                   type="button"
                   onClick={() => setShowPassword(!showPassword)}
-                  className="cursor-pointer absolute right-4 top-1/2 -translate-y-1/2"
+                  className="z-10 cursor-pointer absolute right-4 top-1/2 -translate-y-1/2"
                 >
                   {showPassword ? (
                     <FaEyeSlash size={22} />

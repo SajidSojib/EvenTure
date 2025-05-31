@@ -21,7 +21,7 @@ const Navbar = () => {
             alt="nav logo"
             className="w-10 rounded-full border-0"
           />
-          <h1 className="text-3xl font-bold text-[#5aa48d]">Eventure</h1>
+          <h1 className="text-3xl cinzel font-bold text-[#5aa48d]">Eventure</h1>
         </Link>
 
         {/* nav links */}
@@ -47,13 +47,23 @@ const Navbar = () => {
                 My Profile
               </NavLink>
             </li>
+            <li>
+              <NavLink
+                className={({ isActive }) =>
+                  isActive ? "text-lg border-b-5 border-[#5aa48d]" : "text-lg"
+                }
+                to={"/upgrade"}
+              >
+                Upgrade
+              </NavLink>
+            </li>
           </ul>
         </div>
 
         {/* nav button */}
         <div>
           <div className="hidden lg:flex lg:items-center gap-2">
-            {user ? (
+            {user?.photoURL? (
               <img
                 className="w-10 h-10 p-1 rounded-full ring-2 ring-gray-300"
                 src={user.photoURL}
@@ -108,6 +118,18 @@ const Navbar = () => {
                 to={"/profile"}
               >
                 My Profile
+              </NavLink>
+            </li>
+            <li>
+              <NavLink
+                className={({ isActive }) =>
+                  isActive
+                    ? "text-lg mx-auto border-b-3 border-[#5aa48d]"
+                    : "text-lg mx-auto"
+                }
+                to={"/upgrade"}
+              >
+                Upgrade
               </NavLink>
             </li>
           </ul>

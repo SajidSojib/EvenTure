@@ -1,0 +1,54 @@
+[
+  {
+    "id": "plan_basic",
+    "name": "Basic",
+    "price": "Free",
+    "highlight": "Starter Plan",
+    "features": [
+      "Browse local events",
+      "View event details",
+      "Reserve seats (limited)",
+      "Basic customer support"
+    ],
+    "buttonLabel": "Continue Free",
+    "successMessage": "You're on the Basic Plan – Start exploring events for free!"
+  },
+  {
+    "id": "plan_pro",
+    "name": "Pro",
+    "price": "৳499",
+    "highlight": "Best Value",
+    "features": [
+      "All Basic features",
+      "Unlimited seat reservations",
+      "Priority email support",
+      "Event reminder emails",
+      "Access to members-only events",
+      "Download event calendars",
+      "Bookmark and follow events",
+      "Custom event filters and sorting",
+      "Exclusive early-bird access to selected events"
+    ],
+    "buttonLabel": "Upgrade to Pro",
+    "successMessage": "Welcome to Pro! You've unlocked exclusive features and priority access to top events."
+  },
+  {
+    "id": "plan_elite",
+    "name": "Elite",
+    "price": "৳999",
+    "highlight": "Power Users",
+    "features": [
+      "All Pro features",
+      "Early access to all premium events",
+      "1-on-1 concierge event support",
+      "Access to VIP lounges (select events)",
+      "Personalized event recommendations",
+      "Monthly curated event packs",
+      "Ability to host and promote your own events",
+      "Real-time event notifications",
+      "Free entry to select featured events"
+    ],
+    "buttonLabel": "Go Elite",
+    "successMessage": "🎉 Elite Access Activated! Enjoy VIP perks, premium events, and a personalized event journey."
+  }
+]
