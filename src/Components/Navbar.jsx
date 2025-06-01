@@ -8,8 +8,9 @@ import { AuthContext } from '../Provider/AuthProvider';
 
 const Navbar = () => {
   const [isOpen, setOpen] = useState(false);
-  const {user,signOutUser}=use(AuthContext);
-  console.log(user);
+  const {user, loading,signOutUser}=use(AuthContext);
+  
+  console.log(user,user?.photoURL,loading);
   
   return (
     <div className="border-b-3 border-[#5aa48d] overflow-hidden">
@@ -63,17 +64,17 @@ const Navbar = () => {
         {/* nav button */}
         <div>
           <div className="hidden lg:flex lg:items-center gap-2">
-            {user?.photoURL? (
+            {user?.photoURL ? (
               <img
                 className="w-10 h-10 p-1 rounded-full ring-2 ring-gray-300"
-                src={user.photoURL}
+                src={user?.photoURL}
                 alt=""
               />
             ) : (
               <FaUserCircle size={38} color="#5aa48d" />
             )}
 
-            <Link to={user ? "/" : "/login"}>
+            <Link to={user ? "" : "/login"}>
               <button
                 onClick={user ? signOutUser : () => {}}
                 className="relative inline-flex items-center px-8 py-1 overflow-hidden text-lg font-medium text-primary border-3 border-primary rounded-full hover:text-white group hover:bg-gray-50 group cursor-pointer"

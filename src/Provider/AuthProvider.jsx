@@ -36,22 +36,19 @@ const AuthProvider = ({children}) => {
 
     useEffect(() => {
       const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
-        if (currentUser) {
-          console.log(currentUser);
-          setUser(currentUser);
-        } else {
-          setUser(null);
-        }
+        setUser(currentUser);
         setLoading(false);
       });
       return () => {
         unsubscribe();
       };
-    }, []);
+    },[]);
 
     const userData = {
       user,
+      setUser,
       loading,
+      setLoading,
       createUser,
       signInUser,
       signOutUser,
@@ -59,9 +56,9 @@ const AuthProvider = ({children}) => {
       resetPassword
     };
     return (
-        <AuthContext value={userData}>
+        <AuthContext.Provider value={userData}>
             {children}
-        </AuthContext>
+        </AuthContext.Provider>
     );
 };
 

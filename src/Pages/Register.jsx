@@ -1,54 +1,69 @@
 import React, { use, useState } from 'react';
 import { IoLogInSharp } from "react-icons/io5";
-import { Link } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from '../Provider/AuthProvider';
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 import Swal from 'sweetalert2';
 import { toast } from 'react-toastify';
 import { updateProfile } from 'firebase/auth';
+import { auth } from '../firebase.init';
 
 const Register = () => {
-     const { createUser, googleSignIn } = use(AuthContext);
+     const { createUser, setUser, setLoading, googleSignIn } = use(AuthContext);
      const [showPassword, setShowPassword] = useState(false);
+     const navigate = useNavigate();
+     const location = useLocation();
 
      const handleSubmit = (event) => {
          event.preventDefault();
+         const name = event.target.name.value;
          const email = event.target.email.value;
          const password = event.target.password.value;
          const photo = event.target.photo.value;
 
-
+         setLoading(true);
          
-         createUser(email, password)
-           .then((res) => {
-             //  res.user.displayName = event.target.name.value;
-            //  res.user.photoURL = photo;
-             updateProfile(res.user, {
-               photoURL: photo
-             })
-             Swal.fire({
-               title: "User Created Successfully",
-               text: "You are loged in now",
-               icon: "success",
-               confirmButtonText: "Ok",
-             });
-           })
-           .catch((err) =>{
-            if(err.code === 'auth/email-already-in-use'){
-              toast.error('Email already in use!!! \n"please provide another email or login"')
-            }else{
-                 toast.error(
-               `Missing password requirements!!!\n"`+
-                 err.message.split("[")[1].split("]")[0]+`"`
-             )
-            }
-           }
-            //  toast.error(
-            //    `Missing password requirements!!!\n"`+
-            //      err.message.split("[")[1].split("]")[0]+`"`
-            //  )
-            //  toast.error('Email already in use!!! \n"please provide another email or login"')
-           ); 
+          createUser(email, password)
+            .then((res) => {
+              return updateProfile(res.user, {
+                displayName: name,
+                photoURL: photo,
+              }).then(() => {
+                return auth.currentUser.reload().then(()=>{
+                  setUser({...auth.currentUser})
+                  setLoading(false);
+                  Swal.fire({
+                    title: "User Created Successfully",
+                    text: "You are logged in now",
+                    icon: "success",
+                    confirmButtonText: "Ok",
+                  });
+                  navigate(location?.state || "/");
+                  // window.location.reload();
+                })
+              });
+            })
+            .catch(
+              (err) => {
+                setLoading(false);
+                if (err.code === "auth/email-already-in-use") {
+                  toast.error(
+                    'Email already in use!!! \n"please provide another email or login"'
+                  );
+                } else {
+                  toast.error(
+                    `Missing password requirements!!!\n"` +
+                      err.message.split("[")[1].split("]")[0] +
+                      `"`
+                  );
+                }
+              }
+              //  toast.error(
+              //    `Missing password requirements!!!\n"`+
+              //      err.message.split("[")[1].split("]")[0]+`"`
+              //  )
+              //  toast.error('Email already in use!!! \n"please provide another email or login"')
+            ); 
      }
 
      const handleGoogleSubmit = () => {
@@ -75,6 +90,14 @@ const Register = () => {
           <h1 className="text-5xl text-primary">Register Now!</h1>
           <div className="card-body">
             <fieldset className="fieldset">
+              <label className="label">Name</label>
+              <input
+                type="text"
+                name="name"
+                className="input"
+                placeholder="Name"
+                required
+              />
               <label className="label">Email</label>
               <input
                 type="email"
@@ -114,7 +137,7 @@ const Register = () => {
                 className="mt-3 justify-center relative inline-flex items-center px-8 py-1 overflow-hidden text-base font-medium text-primary border-3 border-primary rounded-sm hover:text-white group hover:bg-gray-50 group cursor-pointer"
               >
                 <span className="absolute left-0 block w-full h-0 transition-all bg-primary opacity-100 group-hover:h-full top-1/2 group-hover:top-0 duration-400 ease"></span>
-                <span className="absolute right-0 flex items-center justify-start w-10 h-10 duration-300 transform translate-x-full group-hover:-translate-x-18 ease">
+                <span className="absolute right-0 flex items-center justify-start w-10 h-10 duration-300 transform translate-x-full group-hover:-translate-x-15 ease">
                   <IoLogInSharp size={25} />
                 </span>
                 <span className="relative">Register</span>

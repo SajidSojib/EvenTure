@@ -1,6 +1,6 @@
 import React, { use, useState } from "react";
 import { IoLogInSharp } from "react-icons/io5";
-import { Link } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../Provider/AuthProvider";
 import Swal from "sweetalert2";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
@@ -10,6 +10,8 @@ const Login = () => {
   const [showPassword, setShowPassword] = useState(false);
   const [remember, setRemember] = useState('');
   const [refmail, setRefmail] = useState('');
+  const navigate = useNavigate();
+  const location = useLocation();
 
   const handleChange = (event) => {
     setRefmail(event.target.value);
@@ -27,6 +29,7 @@ const Login = () => {
           icon: "success",
           confirmButtonText: "Ok",
         });
+        navigate(location?.state || '/');
       })
       .catch((err) => {
         setRemember(err);
@@ -43,6 +46,7 @@ const Login = () => {
           icon: "success",
           confirmButtonText: "Ok",
         });
+        navigate(location?.state ? location?.state : '/');
       })
       .catch((err) => toast.error(err.message));
   };
@@ -84,7 +88,7 @@ const Login = () => {
             </div>
             <div>
               {
-                remember && <p className="mt-2 text-yellow-500">Can't remember password? Click here</p>
+                remember && <p className="mt-2 text-yellow-600">Can't remember password? Click here</p>
               }
               <Link to="/forget-password" state={{email:refmail}} className="link link-hover font-semibold">Forgot password?</Link>
             </div>
@@ -139,6 +143,7 @@ const Login = () => {
             <p className="pt-4 font-semibold text-center text-[14px]">
               Don't have an account?{" "}
               <Link
+                state={location?.state}
                 to={"/register"}
                 className={"link link-hover text-purple-700"}
               >
