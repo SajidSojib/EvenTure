@@ -80,6 +80,7 @@ const Details = () => {
           <fieldset className="fieldset flex-col flex items-center">
             {/* <label className="label">Name</label> */}
             <input
+              required
               name="name"
               type="text"
               className="input"

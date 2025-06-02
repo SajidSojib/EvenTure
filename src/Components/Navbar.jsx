@@ -76,7 +76,7 @@ const Navbar = () => {
                 />
               </div>
             ) : (
-              <FaUserCircle size={38} color="#5aa48d" />
+              <FaUserCircle onClick={() => navigate("/profile")} size={38} color="#5aa48d" />
             )}
 
             <Link to={user ? "" : "/login"}>

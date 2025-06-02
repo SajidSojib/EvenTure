@@ -41,20 +41,20 @@ const Event = ({ event }) => {
                 {event.description}
               </p>
 
-              <div className="flex gap-4 items-center">
-                <button className="flex text-lg items-center gap-2 btn bg-white rounded-4xl border-2 border-[#36705e] text-[#36705e]">
+              <div className="flex flex-col sm:flex-row gap-4 items-center">
+                <button className="flex sm:text-lg items-center gap-2 btn bg-white rounded-4xl border-2 border-[#36705e] text-[#36705e]">
                   <span>Entry Fee: </span>
                   <span>{event.entry_fee}tk</span>
                 </button>
-                <button className="flex text-lg items-center gap-2 btn bg-white rounded-4xl border-2 border-[#36705e] text-[#36705e]">
+                <button className="flex sm:text-lg items-center gap-2 btn bg-white rounded-4xl border-2 border-[#36705e] text-[#36705e]">
                   <span>Date: </span>
                   <span>{event.date}</span>
                 </button>
               </div>
               <div className="mt-3 flex gap-4 items-center">
-                <button className="flex text-lg items-center gap-2 btn bg-[#36705e] rounded-4xl border-2 border-[#36705e] text-white">
+                <button className="flex flex-wrap sm:text-lg items-center gap-2 btn bg-[#36705e] rounded-4xl border-2 border-[#36705e] text-white">
                   <FaLocationDot size={20} />
-                  <span>Location: </span>
+                  <span className='hidden md:block'>Location: </span>
                   <span>{event.location}</span>
                 </button>
               </div>
