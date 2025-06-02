@@ -9,7 +9,7 @@ import { Helmet } from 'react-helmet-async';
 const Home = () => {
     const events = useLoaderData();
     return (
-      <div>
+      <div className='overflow-hidden'>
         <Helmet>
           <title>Home | Eventure</title>
         </Helmet>
