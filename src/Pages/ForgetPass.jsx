@@ -15,6 +15,7 @@ const ForgetPass = () => {
         resetPassword(mail)
         .then(()=>{
             toast.success('Check your email for reset password link')
+            window.location.href = "https://mail.google.com/mail/u/0/#inbox";
         }).catch(err=>console.log(err))
     }
     return (
@@ -41,16 +42,16 @@ const ForgetPass = () => {
                 />
 
                 {/* login btn */}
-                <button
-                  type="submit"
-                  className="mt-3 justify-center relative inline-flex items-center px-8 py-1 overflow-hidden text-base font-medium text-primary border-3 border-primary rounded-sm hover:text-white group hover:bg-gray-50 group cursor-pointer"
-                >
-                  <span className="absolute left-0 block w-full h-0 transition-all bg-primary opacity-100 group-hover:h-full top-1/2 group-hover:top-0 duration-400 ease"></span>
-                  <span className="absolute right-0 flex items-center justify-start w-10 h-10 duration-300 transform translate-x-full group-hover:-translate-x-5 ease">
-                    <MdOutlinePublishedWithChanges size={25} />
-                  </span>
-                  <span className="relative">Reset Password</span>
-                </button>
+                  <button
+                    type="submit"
+                    className="mt-3 justify-center relative inline-flex items-center px-8 py-1 overflow-hidden text-base font-medium text-primary border-3 border-primary rounded-sm hover:text-white group hover:bg-gray-50 group cursor-pointer"
+                  >
+                    <span className="absolute left-0 block w-full h-0 transition-all bg-primary opacity-100 group-hover:h-full top-1/2 group-hover:top-0 duration-400 ease"></span>
+                    <span className="absolute right-0 flex items-center justify-start w-10 h-10 duration-300 transform translate-x-full group-hover:-translate-x-8 ease">
+                      <MdOutlinePublishedWithChanges size={25} />
+                    </span>
+                    <span className="relative">Reset Password</span>
+                  </button>
               </fieldset>
             </div>
           </form>

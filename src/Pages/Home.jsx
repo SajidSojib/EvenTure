@@ -7,7 +7,6 @@ import Offers from '../Components/Offers';
 import Reviews from '../Components/Reviews';
 const Home = () => {
     const events = useLoaderData();
-    
     return (
       <div>
         <Hero events={events}></Hero>

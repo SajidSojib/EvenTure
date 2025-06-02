@@ -9,6 +9,7 @@ import Upgrade from "../Pages/Upgrade";
 import ForgetPass from "../Pages/ForgetPass";
 import PrivateRoutes from "../Layouts/PrivateRoutes";
 import Details from "../Pages/Details";
+import EventDetails from "../Pages/EventDetails";
 
 export const routes = createBrowserRouter([
   {
@@ -27,6 +28,20 @@ export const routes = createBrowserRouter([
         loader: () => fetch("/events.json"),
       },
       {
+        path: "/events/:id",
+        hydrateFallbackElement: (
+          <div className="flex items-center justify-center h-screen">
+            <span className="loading loading-dots loading-xl"></span>
+          </div>
+        ),
+        loader: () => fetch("/events.json"),
+        element: (
+          <PrivateRoutes>
+            <EventDetails></EventDetails>
+          </PrivateRoutes>
+        ),
+      },
+      {
         path: "/login",
         Component: Login,
       },
@@ -40,7 +55,11 @@ export const routes = createBrowserRouter([
       },
       {
         path: "/upgrade",
-        element: <PrivateRoutes><Upgrade></Upgrade></PrivateRoutes>,
+        element: (
+          <PrivateRoutes>
+            <Upgrade></Upgrade>
+          </PrivateRoutes>
+        ),
         hydrateFallbackElement: (
           <div className="flex items-center justify-center h-screen">
             <span className="loading loading-dots loading-xl"></span>
@@ -49,9 +68,13 @@ export const routes = createBrowserRouter([
         loader: () => fetch("/premium.json"),
       },
       {
-        path: '/profile',
-        element: <PrivateRoutes><Details></Details></PrivateRoutes>
-      }
+        path: "/profile",
+        element: (
+          <PrivateRoutes>
+            <Details></Details>
+          </PrivateRoutes>
+        ),
+      },
     ],
   },
 

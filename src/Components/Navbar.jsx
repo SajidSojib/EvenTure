@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link, NavLink } from "react-router";
+import { Link, NavLink, useNavigate } from "react-router";
 import { Spin as Hamburger } from "hamburger-react";
 import { IoLogInSharp } from "react-icons/io5";
 import { FaUserCircle } from "react-icons/fa";
@@ -9,6 +9,7 @@ import { AuthContext } from '../Provider/AuthProvider';
 const Navbar = () => {
   const [isOpen, setOpen] = useState(false);
   const {user, loading,signOutUser}=use(AuthContext);
+  const navigate=useNavigate();
   
   console.log(user,user?.photoURL,loading);
   
@@ -22,7 +23,9 @@ const Navbar = () => {
             alt="nav logo"
             className="w-10 rounded-full border-0"
           />
-          <h1 className="text-3xl cinzel font-bold text-[#5aa48d]">Eventure</h1>
+          <h1 className="hidden sm:block text-3xl cinzel font-bold text-[#5aa48d]">
+            Eventure
+          </h1>
         </Link>
 
         {/* nav links */}
@@ -63,13 +66,16 @@ const Navbar = () => {
 
         {/* nav button */}
         <div>
-          <div className="hidden lg:flex lg:items-center gap-2">
+          <div className="cursor-pointer flex items-center gap-2">
             {user?.photoURL ? (
-              <img
-                className="w-10 h-10 p-1 rounded-full ring-2 ring-gray-300"
-                src={user?.photoURL}
-                alt=""
-              />
+              <div className='tooltip tooltip-left' data-tip={user?.displayName}>
+                <img
+                  onClick={() => navigate("/profile")}
+                  className="w-10 h-10 p-1 rounded-full ring-2 ring-gray-300"
+                  src={user?.photoURL}
+                  alt=""
+                />
+              </div>
             ) : (
               <FaUserCircle size={38} color="#5aa48d" />
             )}
@@ -86,11 +92,11 @@ const Navbar = () => {
                 <span className="relative">{user ? "Logout" : "Login"}</span>
               </button>
             </Link>
+            <div className="lg:hidden flex gap-2 items-center justify-center">
+              <Hamburger toggled={isOpen} toggle={setOpen} color="#5aa48d" />
+            </div>
           </div>
-          <div className="lg:hidden flex gap-2 items-center justify-center">
-            <FaUserCircle size={38} color="#5aa48d" />
-            <Hamburger toggled={isOpen} toggle={setOpen} color="#5aa48d" />
-          </div>
+
           <ul
             tabIndex={0}
             className={`menu menu-sm dropdown-content bg-base-100 rounded-box z-1 w-52 py-2 px-0 shadow absolute new:hidden  duration-250 right-0 ${

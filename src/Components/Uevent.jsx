@@ -1,7 +1,8 @@
 import React from 'react';
+import { useNavigate } from 'react-router';
 
 const Uevent = ({event}) => {
-
+    const navigate = useNavigate();
     return (
       <div data-aos="fade-up">
         <div className="bg-white rounded-2xl flex flex-col gap-4 transform hover:scale-105 duration-300 hover:shadow-xl/30">
@@ -33,7 +34,7 @@ const Uevent = ({event}) => {
                 </p>
               </div>
             </div>
-            <button className="btn bg-[#1a4939] text-white w-full rounded-2xl">
+            <button onClick={()=>navigate(`/events/${event.id}`)} className="btn bg-[#1a4939] text-white w-full rounded-2xl">
               View More
             </button>
           </div>

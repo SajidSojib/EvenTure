@@ -31,17 +31,18 @@ const Details = () => {
     <>
       <div className="w-11/12 md:w-10/12 mx-auto flex flex-col md:flex-row justify-center items-center gap-14 md:gap-20 text-center pt-16 pb-28">
         <img
+          data-aos="fade-right"
           className="w-65 h-65 md:w-80 md:h-80 object-cover rounded-full"
           src={user.photoURL}
           alt=""
         />
-        <div className="space-y-4">
+        <div data-aos="fade-left" className="space-y-4">
           <p className="text-lg text-gray-600">Profile Details</p>
           <p className="text-5xl text-primary font-bold cinzel">
             {user.displayName}
           </p>
           <p className="text-2xl text-primary font-semibold">{user.email}</p>
-          <p className="text-primary">Photo URL: {user.photoURL}</p>
+          <p className="text-primary break-all max-w-xl">Photo URL: {user.photoURL}</p>
 
           <div className="mt-8 flex justify-center gap-4 items-center">
             <button className="flex items-center gap-2 btn bg-white rounded-4xl border-2 border-primary text-primary">
@@ -57,6 +58,7 @@ const Details = () => {
       </div>
 
       <form
+        data-aos="fade-up"
         onSubmit={handleChange}
         className="mb-28 card bg-base-100 mx-auto w-full max-w-xl shrink-0  p-8 sm:transform sm:scale-105 shadow-primary shadow-2xl rounded-3xl"
       >
