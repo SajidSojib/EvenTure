@@ -67,7 +67,7 @@ const Navbar = () => {
         <div>
           <div className="cursor-pointer flex items-center gap-2">
             {user?.photoURL ? (
-              <div className='tooltip tooltip-left' data-tip={user?.displayName}>
+              <div className='tooltip tooltip-left tooltip-primary' data-tip={user?.displayName}>
                 <img
                   onClick={() => navigate("/profile")}
                   className="w-10 h-10 p-1 rounded-full ring-2 ring-gray-300"
