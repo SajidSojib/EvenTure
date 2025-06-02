@@ -5,10 +5,14 @@ import UpcomingEvents from '../Components/UpcomingEvents';
 import OngoingEvents from '../Components/OngoingEvents';
 import Offers from '../Components/Offers';
 import Reviews from '../Components/Reviews';
+import { Helmet } from 'react-helmet-async';
 const Home = () => {
     const events = useLoaderData();
     return (
       <div>
+        <Helmet>
+          <title>Home | Eventure</title>
+        </Helmet>
         <Hero events={events}></Hero>
         <UpcomingEvents events={events}></UpcomingEvents>
         <Suspense

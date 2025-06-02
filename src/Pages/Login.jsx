@@ -5,6 +5,7 @@ import { AuthContext } from "../Provider/AuthProvider";
 import Swal from "sweetalert2";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { toast } from "react-toastify";
+import { Helmet } from "react-helmet-async";
 const Login = () => {
   const { signInUser, googleSignIn } = use(AuthContext);
   const [showPassword, setShowPassword] = useState(false);
@@ -55,6 +56,9 @@ const Login = () => {
       data-aos="zoom-in-up"
       className="py-28 min-h-[calc(100vh-250px)] flex items-center justify-center"
     >
+      <Helmet>
+        <title>Login | Eventure</title>
+      </Helmet>
       <form
         onSubmit={handleSubmit}
         className="card bg-base-100 w-full max-w-sm shrink-0 shadow-primary shadow-2xl p-8 sm:transform sm:scale-105 rounded-3xl"

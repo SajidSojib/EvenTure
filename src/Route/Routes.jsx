@@ -1,7 +1,6 @@
 import { createBrowserRouter, Link } from "react-router";
 import Root from "../Layouts/Root";
 import Home from "../Pages/Home";
-import Error2 from "../Pages/Error2";
 import Error from "../Pages/Error";
 import Login from "../Pages/Login";
 import Register from "../Pages/Register";
@@ -15,7 +14,7 @@ export const routes = createBrowserRouter([
   {
     path: "/",
     Component: Root,
-    errorElement: Error2,
+    errorElement: <Error></Error>,
     children: [
       {
         index: true,
@@ -77,9 +76,8 @@ export const routes = createBrowserRouter([
       },
     ],
   },
-
   {
     path: "*",
-    element: <Error></Error>,
+    Component: Error,
   },
 ]);

@@ -5,6 +5,7 @@ import { RouterProvider } from "react-router";
 import { routes } from "./Route/Routes.jsx";
 import AuthProvider from "./Provider/AuthProvider.jsx";
 import { ToastContainer } from "react-toastify";
+import { HelmetProvider } from "react-helmet-async";
 
 
 createRoot(document.getElementById("root")).render(
@@ -15,9 +16,11 @@ createRoot(document.getElementById("root")).render(
       </div>
     }
   >
-    <AuthProvider>
-    <RouterProvider router={routes}></RouterProvider>
-    <ToastContainer></ToastContainer>
-    </AuthProvider>
+    <HelmetProvider>
+      <AuthProvider>
+        <RouterProvider router={routes}></RouterProvider>
+        <ToastContainer></ToastContainer>
+      </AuthProvider>
+    </HelmetProvider>
   </StrictMode>
 );

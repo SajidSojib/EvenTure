@@ -3,12 +3,14 @@ import { useLoaderData } from "react-router";
 import { IoCheckmarkDoneCircle } from "react-icons/io5";
 import { BsCartCheckFill } from "react-icons/bs";
 import { toast } from "react-toastify";
+import { Helmet } from "react-helmet-async";
 
 const Upgrade = () => {
   const premiumData = useLoaderData();
 
   return (
     <div className="relative w-full h-full">
+      <Helmet><title>Upgrade | Eventure</title></Helmet>
       <div className="absolute hidden w-full bg-gray-50 lg:block h-96" />
       <div className="relative px-4 py-16 mx-auto sm:max-w-xl md:max-w-full lg:max-w-10/12 md:px-24 lg:px-8 lg:py-20">
         <div

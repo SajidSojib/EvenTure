@@ -11,7 +11,7 @@ const Reviews = () => {
   
   return (
     <div
-      className={`py-28 w-11/12 md:w-10/12 gap-14 md:gap-0 mx-auto flex flex-col md:flex-row justify- items-center`}
+      className={`hidden py-28 w-11/12 md:w-10/12 gap-14 md:gap-0 mx-auto flex flex-col md:flex-row justify- items-center`}
     >
       <div data-aos="fade-right" className="space-y-6 md:space-y-14 flex-2">
         <button className="border-b-4 pb-2 border-primary text-2xl text-primary font-semibold">

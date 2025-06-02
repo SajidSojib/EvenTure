@@ -2,9 +2,9 @@ import React from 'react';
 import { toast } from "react-toastify";
 const Oevent = ({event}) => {
     return (
-      <div data-aos={event.id % 2 === 0 ? "fade-up-right" : "fade-up-left"}>
+      <div data-aos={event.id % 2 === 0 ? "fade-right" : "fade-left"}>
         <div
-          className={`p-14 bg-[#d2eae2] rounded-3xl flex items-center justify-between flex-col ${
+          className={`p-6 md:p-10 xl:p-14 bg-[#d2eae2] rounded-3xl flex items-center justify-between flex-col ${
             event.id % 2 === 0 ? "xl:flex-row-reverse" : "xl:flex-row"
           } gap-4 transform hover:scale-105 duration-300 hover:shadow-xl/30`}
         >
@@ -13,11 +13,11 @@ const Oevent = ({event}) => {
             src={event.image}
             alt=""
           />
-          <div className="bg-white rounded-2xl p-6 space-y-6">
+          <div className="bg-white transform scale-90 sm:scale-100 rounded-2xl p-6 space-y-6">
             <h2 className="text-2xl font-bold">{event.eventName}</h2>
             <p>{event.description}</p>
             <div className="space-y-4">
-              <div className="flex gap-14 items-center">
+              <div className="flex justify-between lg:justify-start lg:gap-14 items-center">
                 <span className="bg-[#c1dfd5] p-1 px-3 rounded-2xl text-[#1a4939]">
                   {event.category}
                 </span>

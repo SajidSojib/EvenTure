@@ -7,12 +7,12 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBINkroYKd0qQ3omi3hb_nb5Emvqp8JNww",
-  authDomain: "eventure-f9ba9.firebaseapp.com",
-  projectId: "eventure-f9ba9",
-  storageBucket: "eventure-f9ba9.firebasestorage.app",
-  messagingSenderId: "137588246817",
-  appId: "1:137588246817:web:0a3659574ce0837e36d660",
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderId,
+  appId: import.meta.env.VITE_appId,
 };
 
 // Initialize Firebase

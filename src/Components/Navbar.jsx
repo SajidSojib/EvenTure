@@ -8,10 +8,9 @@ import { AuthContext } from '../Provider/AuthProvider';
 
 const Navbar = () => {
   const [isOpen, setOpen] = useState(false);
-  const {user, loading,signOutUser}=use(AuthContext);
+  const {user, signOutUser}=use(AuthContext);
   const navigate=useNavigate();
   
-  console.log(user,user?.photoURL,loading);
   
   return (
     <div className="border-b-3 border-[#5aa48d] overflow-hidden">
